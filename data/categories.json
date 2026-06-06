@@ -1,0 +1,22 @@
+[
+  {
+    "id": "electronics",
+    "name": "Electronics",
+    "description": "Electronic devices and accessories"
+  },
+  {
+    "id": "clothing",
+    "name": "Clothing",
+    "description": "Men's, Women's and Kids clothing"
+  },
+  {
+    "id": "home",
+    "name": "Home & Garden",
+    "description": "Home and garden products"
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "description": "Sports and fitness equipment"
+  }
+]

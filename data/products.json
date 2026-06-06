@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Wireless Headphones",
+    "description": "High-quality wireless headphones with noise cancellation",
+    "price": 4999,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    "category": "electronics",
+    "stock": 50,
+    "sku": "WH-001",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "prod_002",
+    "name": "USB-C Cable",
+    "description": "Durable USB-C charging cable with fast data transfer",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1625948515291-69613efd103f?w=500",
+    "category": "electronics",
+    "stock": 200,
+    "sku": "UC-001",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "prod_003",
+    "name": "Mechanical Keyboard",
+    "description": "Professional mechanical keyboard with RGB lighting",
+    "price": 7999,
+    "image": "https://images.unsplash.com/photo-1587829191301-f9c91fe5e7b0?w=500",
+    "category": "electronics",
+    "stock": 30,
+    "sku": "MK-001",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "prod_004",
+    "name": "Portable Monitor",
+    "description": "15.6 inch portable USB-C monitor for productivity",
+    "price": 19999,
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=500",
+    "category": "electronics",
+    "stock": 15,
+    "sku": "PM-001",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "prod_005",
+    "name": "USB Hub",
+    "description": "Multi-port USB 3.0 hub with fast data transfer",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1625948515291-69613efd103f?w=500",
+    "category": "electronics",
+    "stock": 100,
+    "sku": "UH-001",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "prod_006",
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with precision tracking",
+    "price": 1999,
+    "image": "https://images.unsplash.com/photo-1587829191301-f9c91fe5e7b0?w=500",
+    "category": "electronics",
+    "stock": 75,
+    "sku": "WM-001",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-01T00:00:00Z"
+  }
+]
